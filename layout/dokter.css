@@ -1,0 +1,13 @@
+/* LAYOUT DOKTER */
+body{
+    font-weight: 500;
+    font-size: 20px;
+    display: grid;
+    grid-template-rows: auto auto 1fr 50px;
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+    "header"
+    "navbar"
+    "main"
+    "footer";
+}

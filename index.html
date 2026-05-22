@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="baju/style.css">
+    <link rel="stylesheet" href="layout/home.css">
+    <link rel="stylesheet" href="baju/hp.css">
+    <link rel="icon" href="src/logopml.jpg">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>UTS: A</title>
+</head>
+<body>
+        <header>
+            <a href="index.html"><img src="src/SIAGAMEDIKA.jpg" alt=""></a>
+        </header>
+        <nav>
+            <div class="menu-button" onclick="toggleMenu()">
+                <i class="bi bi-list" ></i>
+            </div>
+            <ul id="menuList">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="layanan.html">LAYANAN</a></li>
+                <li><a href="dokter.html">DOKTER</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+
+        </nav>
+        <div class="banner">
+            <marquee behavior="scroll" scrollamount="3" onmouseover="this.stop();" onmouseout="this.start();" direction="left">
+                "Cepat, Profesional, Terjangkau"
+            </marquee>
+        </div>
+        <main>
+            <div class="index-jdl">
+                <h2>Layanan Poliklinik</h2>
+            </div>
+                <section class="klinik-container">
+
+                    <article class="klinik-card" onclick="openJadwal('src/jadwal-orto.webp')">
+                        <img src="src/ortho.png" alt="Orthopaedi">
+                        <h3>Klinik Orthopaedi</h3>
+                        <button>Lihat Jadwal</button>
+                    </article>
+
+                    <article class="klinik-card" onclick="openJadwal('src/jadwal-orto.webp')">
+                        <img src="src/mata.png" alt="Kandungan">
+                        <h3>Klinik Kesehatan Mata</h3>
+                        <button>Lihat Jadwal</button>
+                    </article>
+
+                    <article class="klinik-card" onclick="openJadwal('src/jadwal-orto.webp')">
+                        <img src="src/poli_anak.png" alt="Kesehatan Anak">
+                        <h3>Klinik Kesehatan Anak</h3>
+                        <button>Lihat Jadwal</button>
+                    </article>
+
+                    <article class="klinik-card" onclick="openJadwal('src/jadwal-orto.webp')">
+                        <img src="src/dalam.png" alt="Penyakit Dalam">
+                        <h3>Klinik Penyakit Dalam</h3>
+                        <button>Lihat Jadwal</button>
+                    </article>
+
+                    <article class="klinik-card" onclick="openJadwal('src/jadwal-orto.webp')">
+                        <img src="src/urologi.png" alt="Urologi">
+                        <h3>Klinik Urologi</h3>
+                        <button>Lihat Jadwal</button>
+                    </article>
+
+                    <article class="klinik-card" onclick="openJadwal('src/jadwal-orto.webp')">
+                        <img src="src/bedah-umum.png" alt="Bedah Umum">
+                        <h3>Klinik Bedah Umum</h3>
+                        <button>Lihat Jadwal</button>
+                    </article>
+
+                    <article class="klinik-card" onclick="openJadwal('src/jadwal-orto.webp')">
+                        <img src="src/jantung.png" alt="Jantung">
+                        <h3>Klinik Jantung</h3>
+                        <button>Lihat Jadwal</button>
+                    </article>
+
+                    <article class="klinik-card" onclick="openJadwal('src/jadwal-orto.webp')">
+                        <img src="src/tht.png" alt="THT-BKL">
+                        <h3>Klinik THT-BKL</h3>
+                        <button>Lihat Jadwal</button>
+                    </article>
+
+                </section>
+        </main>
+        <div class="jadwal-overlay" id="jadwalOverlay" onclick="closeJadwal()">
+            <img id="jadwalImg" src="" alt="">
+        </div>
+
+        <aside class="right-aside">
+            <img class="iklan" src="src/meningitis.jpeg" alt="" loading="lazy">
+        </aside>
+
+        <footer>&copy; 25.230.0011_Mohamad Farhan Ramadhani | 2026</footer>
+    <script src="otak/main.js"></script>
+</body>
+
+</html>

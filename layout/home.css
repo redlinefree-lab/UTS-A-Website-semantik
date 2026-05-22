@@ -1,0 +1,36 @@
+/* BAGIAN LAYOUT HOME */
+body{
+    height: 100vh;
+    display: grid;
+    grid-template-rows: auto auto auto 1fr 50px;
+    grid-template-columns: 1fr 4fr 1fr;
+    grid-template-areas: 
+    "header  header  header"
+    "navbar  navbar  navbar"
+    "banner  banner  banner"
+    "main    main    right-aside"
+    "footer  footer  footer";
+    font-weight: 600;
+    font-size: 20px;
+}
+
+@media(max-width:767px){
+    body{
+        grid-template-rows: auto 50px 50px 1fr auto auto auto auto 50px;
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "header"
+        "navbar"
+        "banner"
+        "main"
+        "right-aside"
+        "right-aside"
+        "right-aside"
+        "right-aside"
+        "footer"
+        ;
+
+        height: auto;
+        min-height: 100vh;
+    }
+}

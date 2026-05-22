@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="baju/style.css">
+    <link rel="stylesheet" href="layout/layanan.css">
+    <link rel="stylesheet" href="baju/hp.css">
+    <link rel="icon" href="src/logopml.jpg">
+    <title>LAYANAN</title>
+</head>
+<body>
+        <header>
+            <a href="index.html"><img src="src/SIAGAMEDIKA.jpg" alt=""></a>
+        </header>
+        <nav>
+            <div class="menu-button" onclick="toggleMenu()">
+                <i class="bi bi-list" ></i>
+            </div>
+            <ul id="menuList">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="layanan.html">LAYANAN</a></li>
+                <li><a href="dokter.html">DOKTER</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+
+        <main class="layanan">
+            <section class="layanan-jdl">
+            <img src="src/bg-layanan.webp" alt="" loading="lazy">
+            <span>Layanan</span>
+            <h3>RSU Siaga Medika Pemalang</h3>
+            </section>
+
+            <section class="layanan-container">
+                <div onclick="openPopup('src/layanan1.jpeg')"><img src="src/layanan1.jpeg" alt=""></div>
+                <div onclick="openPopup('src/layanan2.jpeg')"><img src="src/layanan2.jpeg" alt=""></div>
+                <div onclick="openPopup('src/layanan3.jpeg')"><img src="src/layanan3.jpeg" alt=""></div>
+                <div onclick="openPopup('src/layanan4.jpeg')"><img src="src/layanan4.jpeg" alt=""></div>
+                <div onclick="openPopup('src/layanan5.jpeg')"><img src="src/layanan5.jpeg" alt=""></div>
+                <div onclick="openPopup('src/layanan6.jpeg')"><img src="src/layanan6.jpeg" alt=""></div>
+
+
+            </section>
+ 
+        </main>
+         <div class="popup-overlay" id="popupOverlay" onclick="closePopup()">
+            <div class="popup-content">
+                    <img id="popupImg" src="" alt="">
+                </div>
+        </div>
+        <footer>&copy; 25.230.0011_Mohamad Farhan Ramadhani | 2026</footer>
+        <script src="otak/main.js"></script>
+</body>
+</html>
